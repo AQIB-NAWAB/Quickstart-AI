@@ -17,6 +17,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className="scroll-smooth">
       <head>
+        <meta
+          name="business-profile-verification"
+          content="jrukAkALkLr7OeW5_bRReMC1px5nJlCjERkaNf_17QQ"
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
